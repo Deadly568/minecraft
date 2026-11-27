@@ -1,0 +1,48 @@
+# SwapShare configuration. Durations are seconds unless stated otherwise.
+swap-interval-seconds: 480
+countdown-warning-seconds: [30, 10, 5, 4, 3, 2, 1]
+swap-history-size: 2
+shared-death: true
+share-xp: false
+share-food: true
+pause-when-alone: true
+reconcile-interval-ticks: 20
+debug: false
+
+sounds:
+  countdown: BLOCK_NOTE_BLOCK_PLING
+  swapped: ENTITY_ENDERMAN_TELEPORT
+  hurt: ENTITY_PLAYER_HURT
+
+titles:
+  countdown: "<gold>Swap in {seconds}s</gold>"
+  swapped: "<green>SWAP!</green>"
+
+scoreboard:
+  title: "<gold><bold>SWAP SHARE</bold></gold>"
+  lines:
+    - "<gray>Status: <white>{status}"
+    - "<gray>Next swap: <white>{next}"
+    - "<gray>Health: <red>{health}❤"
+    - "<gray>Players: <white>{online}/{total}"
+    - "<gray>Swaps: <white>{swaps}"
+    - "<gray>Elapsed: <white>{elapsed}"
+
+messages:
+  prefix: "<gold>[SwapShare]</gold> "
+  no-permission: "<red>You do not have permission."
+  player-only: "<red>This command must be used by a player."
+  started: "<green>Game started with {count} participants."
+  already-running: "<red>The game is already running."
+  stopped: "<yellow>Game stopped. Participants were retained."
+  paused: "<yellow>Game paused."
+  resumed: "<green>Game resumed."
+  not-running: "<red>The game is not running."
+  added: "<green>Added {player}."
+  removed: "<yellow>Removed {player}."
+  not-found: "<red>Player not found."
+  reloaded: "<green>Participant list reloaded."
+  config-reloaded: "<green>Configuration reloaded."
+  swap-skipped: "<yellow>Swap skipped: fewer than two participants online."
+  swap-complete: "<green>Everyone has been swapped!"
+  help: "<gold>Commands: /start /stop /pause /resume /add <player> /remove <player> /list /reload /forceload /swapnow"

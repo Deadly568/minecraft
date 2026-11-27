@@ -1,0 +1,21 @@
+name: SwapShare
+version: '1.0.0'
+main: dev.swapshare.SwapSharePlugin
+api-version: '26.1'
+author: SwapShare
+description: Shared-inventory, shared-health hivemind swap minigame.
+commands:
+  start: {description: Start SwapShare, permission: swapshare.admin}
+  stop: {description: Stop SwapShare, permission: swapshare.admin}
+  pause: {description: Pause SwapShare, permission: swapshare.admin}
+  resume: {description: Resume SwapShare, permission: swapshare.admin}
+  add: {description: Add a participant, usage: /add <player>, permission: swapshare.admin}
+  remove: {description: Remove a participant, usage: /remove <player>, permission: swapshare.admin}
+  list: {description: List participants, permission: swapshare.list}
+  reload: {description: Reload participants, permission: swapshare.admin}
+  forceload: {description: Reload configuration and restart tasks, permission: swapshare.admin}
+  swapnow: {description: Force a swap, permission: swapshare.admin}
+  swapshare: {description: SwapShare help, permission: swapshare.admin}
+permissions:
+  swapshare.admin: {default: op}
+  swapshare.list: {default: true}
